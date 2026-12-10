@@ -30,7 +30,7 @@ The dataset used in this project is a subset of the Online Retail II dataset, wh
 | Cleaned records | 247,363 |
 | Original columns | 8 |
 | Final columns | 21 |
-| Date range | December 2009 – June 2020 |
+| Date range | December 2009 – June 2010 |
 | Countries | 32 |
 | Currency | British Pound (£) |
 
@@ -280,11 +280,8 @@ The final dashboard provides a clear overview of sales performance, customer beh
 
 Data Analyst | SQL | Data Analytics
 
-[LinkedIn](www.linkedin.com/in/sanjay-kumar-a75336294) • [GitHub]()
+[LinkedIn](https://www.linkedin.com/in/sanjay-kumar-a75336294) • [GitHub]()
 
 ## ⭐ Project Purpose
 
-This project was created as part of a data analytics portfolio to demonstrate practical SQL, Python, and Power BI skills used in real business environments. -->
-
-
-
+This project was created as part of a data analytics portfolio to demonstrate practical SQL, Python, and Power BI skills used in real business environments.
